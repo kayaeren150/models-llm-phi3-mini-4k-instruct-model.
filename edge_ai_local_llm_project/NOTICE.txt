@@ -1,0 +1,12 @@
+EDGE AI LOCAL LLM ASSISTANT — NOTICE
+
+This project is a runnable framework (RAG pipeline, embeddings, ONNX GenAI wrapper, CLI),
+but it does NOT include model weights. You must supply your own ONNX GenAI model files.
+
+Example:
+models/
+  llm/
+    phi3-mini-4k-instruct/
+      model.onnx
+      tokenizer.json
+      config.json
